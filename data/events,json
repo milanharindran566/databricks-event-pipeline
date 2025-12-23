@@ -1,0 +1,26 @@
+[
+    {
+        "event_id": 1,
+        "user_id": 101,
+        "event_type": "LOGIN",
+        "event_time": "2024-01-01 10:00:00",
+        "device": "mobile",
+        "country": "IN"
+    },
+    {
+        "event_id": 2,
+        "user_id": 102,
+        "event_type": "CLICK",
+        "event_time": "2024-01-01 10:05:00",
+        "device": "web",
+        "country": "US"
+    },
+    {
+        "event_id": 3,
+        "user_id": 101,
+        "event_type": "LOGOUT",
+        "event_time": "2024-01-01 10:15:00",
+        "device": "mobile",
+        "country": "IN"
+    }
+]

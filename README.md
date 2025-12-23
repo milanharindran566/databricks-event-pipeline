@@ -1,0 +1,2 @@
+This project demonstrates a simple data engineering pipeline built using Databricks, PySpark, Spark SQL, and Delta Lake.
+It follows the Bronze–Silver–Gold architecture and supports incremental data processing.
